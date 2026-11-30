@@ -6,7 +6,7 @@ title: "Formalize Chowla conjecture on correlations of the Liouville function in
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/chowla-conjecture-on-correlations-of-the-liouville-funct/#step-pm-073-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Chowla 
 ### Unlocks
 
 - [[programs/chowla-conjecture-on-correlations-of-the-liouville-funct/pm-073-frontier|Map barriers, subcases & attack frontier for Chowla conjecture on correlations of the Liouville function]]
+- [[programs/chowla-conjecture-on-correlations-of-the-liouville-funct/frt_e124ce1b5114|Push the frontier: Chowla conjecture on correlations of the Liouville function]]
 
 <!-- agihome:end -->
 

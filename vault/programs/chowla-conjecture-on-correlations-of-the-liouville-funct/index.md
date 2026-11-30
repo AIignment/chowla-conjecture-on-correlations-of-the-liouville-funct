@@ -27,6 +27,8 @@ Prove that for the Liouville function lambda, for every k >= 2, distinct nonnega
 
 - [[programs/chowla-conjecture-on-correlations-of-the-liouville-funct/pm-073-formalize|Formalize Chowla conjecture on correlations of the Liouville function in Lean 4]] `verified` · w20
 - [[programs/chowla-conjecture-on-correlations-of-the-liouville-funct/pm-073-frontier|Map barriers, subcases & attack frontier for Chowla conjecture on correlations of the Liouville function]] `verified` · w30
+- [[programs/chowla-conjecture-on-correlations-of-the-liouville-funct/frt_e124ce1b5114|Push the frontier: Chowla conjecture on correlations of the Liouville function]] `verified` · w60
+- [[programs/chowla-conjecture-on-correlations-of-the-liouville-funct/task_715f6a7dc7efc452|Compute the finite-prime factor for a cluster of arbitrary shifts]] `verified` · w10
 
 <!-- agihome:end -->
 

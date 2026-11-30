@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Chowla conjecture on correl
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/chowla-conjecture-on-correlations-of-the-liouville-funct/#step-pm-073-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/chowla-conjecture-on-correlations-of-the-liouville-funct/pm-073-formalize|Formalize Chowla conjecture on correlations of the Liouville function in Lean 4]]
+
+### Unlocks
+
+- [[programs/chowla-conjecture-on-correlations-of-the-liouville-funct/frt_e124ce1b5114|Push the frontier: Chowla conjecture on correlations of the Liouville function]]
 
 <!-- agihome:end -->
 
